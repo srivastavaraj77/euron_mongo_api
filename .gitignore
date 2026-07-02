@@ -1,0 +1,4 @@
+# here we will mention all the files which we dont want to push on github
+
+.env
+myenv

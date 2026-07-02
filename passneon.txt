@@ -1,0 +1,5 @@
+postgresql://neondb_owner:npg_n3EwcrL2Agsf@ep-flat-hill-atshweeq-pooler.c-9.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+
+mongodb+srv://raj:rajabhi1234@cluster0.lqgrmmn.mongodb.net/?appName=Cluster0
+
+python -m pip install pymongo
